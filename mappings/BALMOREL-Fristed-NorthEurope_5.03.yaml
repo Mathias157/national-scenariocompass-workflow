@@ -1,0 +1,39 @@
+model:
+  - BALMOREL-Fristed-NorthEurope_5.03
+native_regions:
+  - Belgium
+  - Denmark
+  - Estonia
+  - Finland
+  - Germany
+  - Latvia
+  - Lithuania
+  - Netherlands
+  - Norway
+  - Poland
+  - Sweden
+  - United Kingdom
+common_regions:
+  - European Union:
+    - Belgium
+    - Denmark
+    - Estonia
+    - Finland
+    - Germany
+    - Latvia
+    - Lithuania
+    - Netherlands
+    - Poland
+    - Sweden
+  - European Union and United Kingdom:
+    - Belgium
+    - Denmark
+    - Estonia
+    - Finland
+    - Germany
+    - Latvia
+    - Lithuania
+    - Netherlands
+    - Poland
+    - Sweden
+    - United Kingdom
